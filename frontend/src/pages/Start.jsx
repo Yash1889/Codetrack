@@ -53,36 +53,36 @@ export default function Home() {
 
   const features = [
     {
-      icon: <BarChart2 className="h-6 w-6 text-blue-500" />,
-      title: "Unified Coding Profiles Dashboard",
-      description: "Analyze all your coding profiles (LeetCode, CodeChef, CodeForces) in one comprehensive dashboard with performance metrics and insights."
+      icon: <BarChart2 className="h-6 w-6 text-emerald-600" />,
+      title: "All Your Coding Profiles, One Place",
+      description: "See your LeetCode, CodeChef, and Codeforces stats in a single, unified dashboard with beautiful insights."
     },
     {
-      icon: <Calendar className="h-6 w-6 text-blue-500" />,
-      title: "Contest Reminders & Calendar",
-      description: "Never miss a coding contest with automated reminders and a unified calendar showing all upcoming contests across platforms."
+      icon: <Calendar className="h-6 w-6 text-lime-600" />,
+      title: "Never Miss a Contest Again",
+      description: "Automatic reminders and a smart calendar keep you updated on every upcoming coding contest."
     },
     {
-      icon: <TrendingUp className="h-6 w-6 text-blue-500" />,
-      title: "Performance Analytics",
-      description: "Track your progress over time with detailed analytics and visualizations of your problem-solving patterns and contest performance."
+      icon: <TrendingUp className="h-6 w-6 text-teal-600" />,
+      title: "Progress Tracking & Insights",
+      description: "Visualize your problem-solving journey and contest progress with interactive analytics."
     },
     {
-      icon: <Code className="h-6 w-6 text-blue-500" />,
-      title: "Multi-Platform Integration",
-      description: "Connect your CodeChef, LeetCode, and CodeForces accounts for centralized tracking and analysis."
+      icon: <Code className="h-6 w-6 text-yellow-600" />,
+      title: "Connect Every Platform",
+      description: "Link your favorite coding profiles for effortless, centralized tracking and analysis."
     },
   ];
 
   return (
-    <div className="flex flex-col min-h-screen bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800">
+    <div className="flex flex-col min-h-screen bg-gradient-to-b from-teal-100 via-lime-200 to-emerald-300 dark:from-teal-900 dark:via-lime-800 dark:to-emerald-900">
       {/* Navigation */}
       <nav className={`fixed w-full z-10 transition-all duration-300 ${isScrolled ? 'bg-white dark:bg-gray-900 shadow-md' : 'bg-transparent'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center">
               <div className="flex-shrink-0">
-                <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">CPier</span>
+                <span className="text-2xl font-bold text-blue-600 dark:text-blue-400">CodeTrack</span>
               </div>
               <div className="hidden md:block">
                 <div className="ml-10 flex items-baseline space-x-4">
@@ -119,7 +119,7 @@ export default function Home() {
               className="mt-3 max-w-md mx-auto text-base text-gray-500 dark:text-gray-400 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl"
               variants={itemVariants}
             >
-              CPier unifies your competitive coding profiles, tracks your progress, and keeps you updated on all upcoming contests across platforms - all in one place.
+              CodeTrack unifies your competitive coding profiles, tracks your progress, and keeps you updated on all upcoming contests across platforms - all in one place.
             </motion.p>
             <motion.div
               className="mt-8 sm:flex sm:justify-center"
@@ -186,16 +186,17 @@ export default function Home() {
             </div>
             <div className="flex items-center space-x-4">
               <a
-                href="https://github.com/suveerprasad/cp-tracker"
-                className="text-gray-400 hover:text-blue-400 transition-colors duration-300"
+                href="https://github.com/Yash1889/Codetrack"
+                className="text-lime-200 hover:text-emerald-400 transition-colors duration-300"
                 aria-label="GitHub"
+                target="_blank" rel="noopener noreferrer"
               >
                 <Github className="h-6 w-6" />
               </a>
             </div>
 
             <p className="text-sm text-gray-400">
-              © 2025 CPier. All rights reserved.
+              © 2025 CodeTrack. All rights reserved.
             </p>
           </div>
         </div>

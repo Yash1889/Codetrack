@@ -59,7 +59,7 @@ const Headers = () => {
   ];
 
   return (
-    <header className="bg-gradient-to-r from-slate-800 to-gray-900 backdrop-blur-md border-b border-slate-700 shadow-md relative z-50">
+    <header className="bg-gradient-to-r from-purple-700 via-pink-500 to-red-400 backdrop-blur-md border-b border-rose-300 shadow-md relative z-50">
       <div className="container mx-auto px-6 py-4 flex justify-between items-center">
         {/* Logo and Title - Now clickable and redirects to dashboard */}
         <Link to="/dashboard" className="flex items-center space-x-3">
@@ -69,11 +69,11 @@ const Headers = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <svg className="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-8 h-8 text-rose-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 9l3 3-3 3m5 0h3m-11 4h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
-            <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-300">
-              CPier
+            <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-pink-200 to-yellow-200">
+              CodeTrack
             </h1>
           </motion.div>
         </Link>
@@ -82,7 +82,7 @@ const Headers = () => {
         <nav className="hidden md:flex space-x-8 relative z-50">
           <Link
             to="/dashboard"
-            className={`relative group font-medium transition-all duration-300 ${isActive('/dashboard') ? 'text-blue-400' : 'text-white hover:text-blue-400'}`}
+            className={`relative group font-medium transition-all duration-300 ${isActive('/dashboard') ? 'text-yellow-200' : 'text-white hover:text-yellow-100'}`}
           >
             Dashboard
             <span className={`absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-400 transition-all duration-300 group-hover:w-full ${isActive('/dashboard') ? 'w-full' : ''}`}></span>
@@ -107,11 +107,11 @@ const Headers = () => {
               onClick={() => setIsDropdownOpen(!isDropdownOpen)}
               className={`relative group font-medium transition-all duration-300 flex items-center space-x-1 ${
                 isActive('/leetcode') || isActive('/codeforces') || isActive('/codechef') 
-                  ? 'text-blue-400' 
-                  : 'text-white hover:text-blue-400'
+                  ? 'text-yellow-200' 
+                  : 'text-white hover:text-yellow-100'
               }`}
             >
-              <span>Coding Profiles</span>
+              <span>Connected Platforms</span>
               <motion.span
                 animate={{ rotate: isDropdownOpen ? 180 : 0 }}
                 transition={{ duration: 0.2 }}
@@ -185,6 +185,12 @@ const Headers = () => {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
         >
+          {/* GitHub link */}
+          <a href="https://github.com/Yash1889/Codetrack" target="_blank" rel="noopener noreferrer" title="GitHub Repository">
+            <svg className="w-6 h-6 text-yellow-200 hover:text-white transition-colors" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.426 2.865 8.184 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.154-1.11-1.461-1.11-1.461-.908-.62.069-.608.069-.608 1.004.07 1.532 1.032 1.532 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.221-.253-4.555-1.112-4.555-4.951 0-1.093.39-1.987 1.029-2.687-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.295 2.748-1.025 2.748-1.025.546 1.378.203 2.397.1 2.65.64.7 1.028 1.594 1.028 2.687 0 3.847-2.337 4.695-4.566 4.944.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.749 0 .268.18.579.688.481C19.138 20.2 22 16.447 22 12.021 22 6.484 17.523 2 12 2z"/>
+            </svg>
+          </a>
           <motion.button
             className="p-2 rounded-full hover:bg-slate-700 transition-all duration-300 shadow-md"
             whileHover={{ scale: 1.05 }}
